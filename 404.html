@@ -6,9 +6,13 @@
 <meta name="robots" content="noindex">
 <title>Page not found</title>
 <script>
-var demos = ["accountanttax", "airline", "asterisk", "baobao-redesign", "biangbiangnoodle", "bobatea", "chanandco", "chapellawsolicitors", "chungrea", "ciaobella", "compazfinance", "da-mario", "demo-accountant", "demo-estate-agent", "demo-immigration", "eliteimmigration", "gladacc", "handian", "hk2ukproperty", "iqtiaccountants", "isolabella", "jitau", "joyhomeuk", "knightsproperties", "kyaccountancy", "lamtor", "law-firm-demo", "lee-kan", "leung-notary", "leung-solicitors", "luoliphant", "maggie-wong-co", "medlocksolicitors", "nostimo", "oneimmigration", "onroadproperty", "otse", "prixfixe", "promisedland", "rcuklegal", "smore", "tan-co-accountants", "tangca", "theshellseafood", "tigerbitespig", "truelovefinancialservices", "ttwlondon", "ukpm", "ulinkproperty", "vnwlim", "wilsonconveyancing", "withyouproperty", "wonderbowl", "wong-yip", "yumyumbites"];
-if (demos.indexOf(location.pathname.split('/')[1].toLowerCase()) > -1)
-  location.replace('https://demo.ux-circles.com' + location.pathname + location.search + location.hash);
+var demos = ["accountanttax", "airline", "asterisk", "baobao-redesign", "biangbiangnoodle", "bobatea", "chanandco", "chapellawsolicitors", "chungrea", "ciaobella", "compazfinance", "da-mario", "demo-accountant", "demo-estate-agent", "demo-immigration", "eliteimmigration", "gladacc", "handian", "hk2ukproperty", "iqtiaccountants", "Isolabella", "jitau", "joyhomeuk", "knightsproperties", "kyaccountancy", "lamtor", "law-firm-demo", "lee-kan", "leung-notary", "leung-solicitors", "luoliphant", "Maggie-Wong-Co", "medlocksolicitors", "nostimo", "oneimmigration", "onroadproperty", "otse", "prixfixe", "promisedland", "rcuklegal", "smore", "Tan-Co-Accountants", "tangca", "theshellseafood", "tigerbitespig", "truelovefinancialservices", "ttwlondon", "ukpm", "ulinkproperty", "vnwlim", "wilsonconveyancing", "withyouproperty", "wonderbowl", "wong-yip", "yumyumbites"];
+var parts = location.pathname.split('/');
+var demo = demos.find(function (d) { return d.toLowerCase() === parts[1].toLowerCase(); });
+if (demo) {
+  parts[1] = demo;
+  location.replace('https://demo.ux-circles.com' + parts.join('/') + location.search + location.hash);
+}
 </script>
 </head>
 <body><p>Page not found. Go to <a href="https://ux-circles.com">ux-circles.com</a></p></body>
